@@ -1,0 +1,6 @@
+{
+  "name": "Legal Metrology - Verification & Certification Portal",
+  "description": "Secure web-based platform for online verification, QR digital certification, and lifecycle management of weighing and measuring instruments under Legal Metrology regulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
